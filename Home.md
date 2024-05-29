@@ -18,29 +18,32 @@ Food
 Non-Alcoholic Beverages
 Hot Drinks
 
-**### Navigation**: Smooth navigation between sections with a back button for easy return to the homepage.
-**### Interactive Display**: Sections and subsections are displayed dynamically based on user interaction, enhancing the user experience.
-**## Technologies Used**
-**### HTML**: The structure of the web pages is built using HTML, providing the foundation for content display.
-**### CSS**: Styling and layout are managed with CSS to ensure a visually appealing and responsive design.
-**### JavaScript**: Interactive features and dynamic content display are powered by JavaScript, making the application engaging and user-friendly.
+* Navigation: Smooth navigation between sections with a back button for easy return to the homepage.
+* Interactive Display: Sections and subsections are displayed dynamically based on user interaction, enhancing the user experience.
+* Technologies Used
+* HTML: The structure of the web pages is built using HTML, providing the foundation for content display.
+* CSS: Styling and layout are managed with CSS to ensure a visually appealing and responsive design.
+* JavaScript: Interactive features and dynamic content display are powered by JavaScript, making the application engaging and user-friendly.
+
 How to Use
-### Visit the Application: You can access the application through the following [link](https://jauxiliumb.github.io/TkKovacic/).
-**## Navigate Through Sections**: Use the navigation options to explore different product categories. The back button allows you to return to the homepage easily.
-**## Explore Products**: Click on any product category to view the detailed offerings within that category.
-**# Code Highlights**
-HTML
+* Visit the Application: You can access the application through the following [link](https://jauxiliumb.github.io/TkKovacic/).
+* Navigate Through Sections: Use the navigation options to explore different product categories. The back button allows you to return to the homepage easily.
+* Explore Products: Click on any product category to view the detailed offerings within that category.
+
+# Code Highlights
+
+> HTML
 The HTML structure includes sections for the homepage, different product categories, and contact information. Each section is identified by unique IDs to facilitate dynamic content display through JavaScript.
 
-CSS
+> CSS
 The CSS file contains styles for the overall layout, typography, and specific classes used to manage the visibility of different sections and subsections.
 
-JavaScript
+> JavaScript
 The JavaScript file includes functions for:
 
-Displaying and hiding sections (showHomepage, showPonudba, showKontakt).
-Managing subsections visibility (showSubsection, hideAllSubsections).
-Event listeners for page load and user interactions (DOMContentLoaded).
+* Displaying and hiding sections (showHomepage, showPonudba, showKontakt).
+* Managing subsections visibility (showSubsection, hideAllSubsections).
+* Event listeners for page load and user interactions (DOMContentLoaded).
 
 `document.addEventListener('DOMContentLoaded', function() {`
     `showHomepage(); `
@@ -62,4 +65,4 @@ Improve the user experience with animations and transitions.
 **# Feedback and Contributions**
 I welcome any feedback and contributions to this project. Feel free to fork the repository, make improvements, and submit pull requests. You can also open issues for any bugs or suggestions for new features.
 
-_Thank you for visiting the TkKovacic Ponudba repository. I hope you find the application useful and engaging!_
+_Thank you for visiting the TkKovacic Ponudba repository. I hope you find the application useful and engaging!
