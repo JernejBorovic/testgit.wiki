@@ -1,1 +1,1 @@
-![](https://univerzamb-my.sharepoint.com/:i:/g/personal/jernej_borovic_student_um_si/EUZd0WEGd_ZIjDzsQWrwEoQB7qR81vifJpPKNstFf0tPcw?e=1uxia3)
+![URL povezava do QR kode.](https://univerzamb-my.sharepoint.com/:i:/g/personal/jernej_borovic_student_um_si/EUZd0WEGd_ZIjDzsQWrwEoQB7qR81vifJpPKNstFf0tPcw?e=1uxia3)
