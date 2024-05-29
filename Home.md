@@ -41,15 +41,15 @@ The CSS file contains styles for the overall layout, typography, and specific cl
 > JavaScript
 The JavaScript file includes functions for:
 
-* Displaying and hiding sections (showHomepage, showPonudba, showKontakt).
-* Managing subsections visibility (showSubsection, hideAllSubsections).
-* Event listeners for page load and user interactions (DOMContentLoaded).
+> Displaying and hiding sections (showHomepage, showPonudba, showKontakt).
+> Managing subsections visibility (showSubsection, hideAllSubsections).
+> Event listeners for page load and user interactions (DOMContentLoaded).
 
-`document.addEventListener('DOMContentLoaded', function() {`
+> `document.addEventListener('DOMContentLoaded', function() {`
     `showHomepage(); `
 `});`
 
-This snippet ensures that the homepage is displayed when the user first visits the application.
+> This snippet ensures that the homepage is displayed when the user first visits the application.
 
 # Development Journey
 This project was a significant learning experience, allowing me to apply theoretical knowledge to a practical task. Over the 40 hours spent on this project, I encountered and overcame various challenges, enhancing my understanding of web development concepts and practices.
