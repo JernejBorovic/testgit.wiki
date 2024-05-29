@@ -1,12 +1,12 @@
-**# Welcome to the TkKovacic Ponudba Repository!**
+# Welcome to the TkKovacic Ponudba Repository!
 
-**## Overview**
+# Overview
 Welcome to the TkKovacic Ponudba repository! This project represents my first foray into web development, utilizing the skills and knowledge I acquired from school in HTML, CSS, and JavaScript. I dedicated approximately 40 hours to creating this project, and I'm excited to share the results with you.
 
-**## Project Description**
+# Project Description
 TkKovacic Ponudba is a web-based application designed to showcase various product offerings in a structured and user-friendly manner. The application features multiple sections, each dedicated to a different category of products, including beverages (both alcoholic and non-alcoholic) and food items. The user can navigate through these sections seamlessly, thanks to the intuitive design and interactive elements implemented using JavaScript.
 
-**## Features**
+# Features
 Homepage: The main landing page that provides an overview and quick access to different sections of the application.
 Product Categories: Organized sections for different product categories such as:
 Waters
@@ -51,10 +51,10 @@ The JavaScript file includes functions for:
 
 This snippet ensures that the homepage is displayed when the user first visits the application.
 
-**# Development Journey**
+# Development Journey
 This project was a significant learning experience, allowing me to apply theoretical knowledge to a practical task. Over the 40 hours spent on this project, I encountered and overcame various challenges, enhancing my understanding of web development concepts and practices.
 
-**# Future Enhancements**
+# Future Enhancements
 In future iterations, I plan to:
 
 Add more detailed product information and images.
@@ -62,7 +62,7 @@ Implement a search functionality to quickly locate products.
 Enhance the styling with advanced CSS techniques.
 Improve the user experience with animations and transitions.
 
-**# Feedback and Contributions**
+# Feedback and Contributions
 I welcome any feedback and contributions to this project. Feel free to fork the repository, make improvements, and submit pull requests. You can also open issues for any bugs or suggestions for new features.
 
-_Thank you for visiting the TkKovacic Ponudba repository. I hope you find the application useful and engaging!
+Thank you for visiting the TkKovacic Ponudba repository. I hope you find the application useful and engaging!
