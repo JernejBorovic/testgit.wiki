@@ -1,1 +1,4 @@
-![URL povezava do QR kode.](https://univerzamb-my.sharepoint.com/:i:/g/personal/jernej_borovic_student_um_si/EUZd0WEGd_ZIjDzsQWrwEoQB7qR81vifJpPKNstFf0tPcw?e=1uxia3)
+![qr](https://github.com/JernejBorovic/testgit/assets/170798193/a7ff5f97-b093-41a5-a507-3cc4cee8d839)
+
+
+
